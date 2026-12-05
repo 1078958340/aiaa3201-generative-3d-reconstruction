@@ -126,3 +126,7 @@ Forward local port 6009 to the host's port 6009 over SSH. From a local Python en
 This course experiment uses [Immediate 3D Gaussian Splatting by Meuleman et al.](https://arxiv.org/abs/2607.14481) and its [research license](part2/upstream-licenses/i3dgs.md). Additional dependencies retain their upstream terms. The example renders and metrics draw on the course scenes from [DL3DV-10K](https://dl3dv-10k.github.io/DL3DV-10K/), [RealEstate10K](https://google.github.io/realestate10k/), and the Waymo Open Dataset.
 
 This work was made using the Waymo Open Dataset, provided by Waymo LLC under the Waymo Dataset License Agreement for Non-Commercial Use, and access and use of the work are governed by that agreement. [Waymo dataset terms](https://waymo.com/open/terms/)
+
+## Part 3 · Closed-loop generative reconstruction
+
+[Model setup and verification](part3/README.md)
