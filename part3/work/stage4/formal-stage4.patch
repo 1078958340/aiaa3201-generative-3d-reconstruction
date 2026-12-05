@@ -1,0 +1,100 @@
+--- a/training.py
++++ b/training.py
+@@ -109,7 +109,8 @@
+     ])
+     history = []
+     real_names, pseudo_names = list(real), list(pseudo)
+-    if spec["steps"] % len(real_names) or spec["steps"] % len(pseudo_names):
++    if ((spec["steps"] % len(real_names) and not spec.get("allow_partial_cycle", False))
++        or spec["steps"] % len(pseudo_names)):
+         raise ValueError("The update schedule must visit all real and pseudo views equally within each set")
+     for step in range(spec["steps"]):
+         optimizer.zero_grad(set_to_none=True)
+@@ -164,7 +165,7 @@
+     save_comparison(rows, out / "generation.png")
+ 
+ 
+-def main(number, project, bundle, run, out):
++def main(number, project, bundle, run, out, *, load_checkpoint=checkpoint_for, cameras_path=None):
+     stage = f"round{number}"
+     train = bundle / "train"
+     config_path = train / "config.json"
+@@ -174,9 +175,11 @@
+     np.random.seed(config["training"]["seed"])
+     gpu = start_gpu(config["budget"])
+     started = perf_counter()
+-    initial, source = checkpoint_for(run, train, number - 1)
++    initial, source = load_checkpoint(run, train, number - 1)
+     print(f"{stage} input {source['path']} SHA-256 {source['sha256']}")
+-    cameras_path = run / "round0/cameras.json"
++    if cameras_path is None:
++        cameras_path = run / "round0/cameras.json"
++    check_sha256(cameras_path, config["cameras_sha256"])
+     cameras = read_json(cameras_path)
+     shutil.copyfile(cameras_path, out / "cameras.json")
+     parameters = cuda_parameters(initial)
+--- a/evaluate.py
++++ b/evaluate.py
+@@ -123,7 +123,7 @@
+ 
+ 
+ @torch.no_grad()
+-def evaluate(number, project, bundle, run, out):
++def evaluate(number, project, bundle, run, out, *, load_checkpoint=checkpoint_for, compare_part2_baseline=True):
+     train, inputs = bundle / "train", bundle / "eval"
+     train_config = read_json(train / "config.json")
+     config = read_json(inputs / "config.json")
+@@ -147,7 +147,7 @@
+ 
+     started = perf_counter()
+     gpu = start_gpu(train_config["budget"])
+-    arrays, checkpoint = checkpoint_for(run, train, number)
++    arrays, checkpoint = load_checkpoint(run, train, number)
+     render = Part2Renderer(arrays, config["intrinsics_i3dgs"], config["size"], train_config["sh_degree"])
+     perceptual = lpips.LPIPS(net="vgg", version="0.1", verbose=False).cuda().eval()
+     (out / "render").mkdir()
+@@ -200,7 +200,7 @@
+         "per_view_sha256": sha256(out / "per-view.csv"),
+         "gpu": finish_gpu(gpu), "seconds": perf_counter() - started,
+     }
+-    if number == 0:
++    if number == 0 and compare_part2_baseline:
+         gate = baseline_comparison(inputs, config, rows, out)
+         report["status"] = gate["status"]
+         report["vs_part2"] = gate
+--- a/verify.py
++++ b/verify.py
+@@ -106,11 +106,12 @@
+     return generation
+ 
+ 
+-def audit_eval(run, number, config, checkpoint):
++def audit_eval(run, number, config, checkpoint, *, evaluation_path=None, truth_dir=None, compare_part2_baseline=True):
+     stage = f"eval{number}"
+     passed(run, stage, f"EVAL{number}_OK")
+     folder = run / stage
+-    evaluation_path = run / "local/eval/config.json"
++    if evaluation_path is None:
++        evaluation_path = run / "local/eval/config.json"
+     evaluation = read_json(evaluation_path)
+     report = read_json(folder / "report.json")
+     require(report["checkpoint"] == checkpoint and report["status"] == "passed", f"{stage} used an unexpected checkpoint")
+@@ -119,7 +120,8 @@
+     rows_path = folder / "per-view.csv"
+     check_sha256(rows_path, report["per_view_sha256"])
+     rows = csv_rows(rows_path)
+-    truth_dir = PROJECT / "data/processed/part1" / config["scene"] / "test/images"
++    if truth_dir is None:
++        truth_dir = PROJECT / "data/processed/part1" / config["scene"] / "test/images"
+     names = list(evaluation["test_images_sha256"])
+     require([row["image"] for row in rows] == names and len(rows) == report["count"],
+             f"{stage} skipped, duplicated or reordered the fixed test frames")
+@@ -154,7 +156,7 @@
+     require(report["gpu"]["peak_reserved_bytes"] <= config["budget"]["max_torch_peak_reserved_gib"] * 1024**3,
+             f"{stage} exceeded the allocated GPU budget")
+ 
+-    if number == 0:
++    if number == 0 and compare_part2_baseline:
+         archived = PROJECT / "runs/part2" / config["scene"] / "eval" / evaluation["part2_eval"]
+         check_sha256(archived / "alignment.json", evaluation["alignment_sha256"])
+         check_sha256(archived / "sparse-per-view.csv", evaluation["part2_scores_sha256"])

@@ -1,0 +1,65 @@
+{
+  "version": "part3-formal-v1",
+  "input_plan_sha256": "a379a28e299a7474fce9cdaca21574963e3aa20d42655c7439b88dd2eb7d2a4a",
+  "scenes": {
+    "DL3DV-2": {
+      "run_id": "dl3dv2-formal-20261205-01", "part2_run": "run.fwuHtW",
+      "part2_eval": "run.c4cc66il", "num_gaussians": 29368, "anchor_count": 8,
+      "test_count": 39, "size": [256, 256],
+      "model_sha256": "2905dba7faf7de30d593542ef749f20dd2b84ef01fd23bf357854c8ab69d7c97",
+      "alignment_sha256": "226e6a64576554a076d20d8dfa6b9d05c705b49ada33ac666073c7488463890c"
+    },
+    "Re10k-1": {
+      "run_id": "re10k1-formal-20261205-01", "part2_run": "run.vkT0Uh",
+      "part2_eval": "run.c7l19u7l", "num_gaussians": 18215, "anchor_count": 3,
+      "test_count": 23, "size": [256, 256],
+      "model_sha256": "c8c36bd4d0ec340adb0ffa1618fa873aaa8d934d1669109aa52ff7957395f946",
+      "alignment_sha256": "a7444ee9ec4cd89bbed0379f058a5cde89ea94287da923dc8ac63ff7f8d5bf61"
+    },
+    "Waymo-405841": {
+      "run_id": "waymo405841-formal-20261205-01", "part2_run": "run.0XwXaY",
+      "part2_eval": "run.dnejx4hm", "num_gaussians": 78731, "anchor_count": 5,
+      "test_count": 25, "size": [960, 640],
+      "model_sha256": "cc58e9e4e4d1bbca2f24f7b26deb79dd033232af37b27cce506e5052181b3509",
+      "alignment_sha256": "b8d44bed1deae1e6df9be3b81b7428d14b5c15d38e7e4cde8bfac377e79f9966"
+    }
+  },
+  "sh_degree": 3,
+  "view_selection": {
+    "views_per_round": 2,
+    "fraction": 0.5,
+    "min_sift_fundamental_inliers": 8,
+    "min_anchor_frustum_overlap": 0.25,
+    "method": "Adjacent saved training poses; prioritize anchor pairs supported by image matches and shared model visibility, then descending frame gap, separation from the already chosen midpoint, and SIFT inlier count; use the earlier real anchor as reference for the midpoint. Hold the target poses fixed for both rounds."
+  },
+  "raster": {
+    "near_plane": 0.2, "far_plane": 10000000000.0,
+    "eps2d": 0.3, "rasterize_mode": "classic", "packed": false
+  },
+  "difix": {
+    "source_commit": "c76edc595586e16732c91ddee82f3a6d83a8a9cc",
+    "model_revision": "d4830559772a5795c9d136302c5b197d6418d3fb",
+    "pipeline_sha256": "2f73e2708b3f9ce560800163554f869e5e43e3a42049f67da3609f7736cbab3a",
+    "prompt": "remove degradation", "timestep": 199, "guidance_scale": 0.0,
+    "seed": 0, "generation_alpha_threshold": 0.5
+  },
+  "training": {
+    "steps": 120, "seed": 0, "real_weight": 1.0, "pseudo_weight": 0.2,
+    "learning_rates": {
+      "means": 0.00005, "log_scales": 0.0002, "quats_wxyz": 0.0001,
+      "opacity_logits": 0.0005, "sh0": 0.001, "shN": 0.00005
+    }
+  },
+  "evaluation": {
+    "weak_coverage_threshold": 0.7,
+    "baseline_tolerances": {"mae_8bit": 0.25, "psnr_db": 0.05, "ssim": 0.002, "lpips_vgg": 0.002},
+    "i3dgs_source_sha256": "768202c7f949693edd4b6598bdb712dc8f2a1f9886907b3d1da082fca048ab25",
+    "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "lpips_version": "0.1.4", "scipy_version": "1.15.3"
+  },
+  "budget": {
+    "devices": 1, "gpu_model": "RTX A6000", "max_torch_peak_reserved_gib": 20,
+    "min_free_gpu_mib": 22528,
+    "setup_timeout_minutes": 45, "eval_timeout_minutes": 30, "round_timeout_minutes": 30
+  }
+}

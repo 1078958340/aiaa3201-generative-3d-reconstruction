@@ -6,3 +6,10 @@ part2/input_plan.json -text
 
 # Preserve the upstream Markdown hard line breaks in the license.
 part2/upstream-licenses/i3dgs.md whitespace=-blank-at-eol
+
+# Keep the archived bytes for the Stage 4 runtime manifest.
+part3/work/stage4/optimize_control.py -text whitespace=cr-at-eol
+part3/work/stage4/protocol-stage4.json -text whitespace=cr-at-eol
+
+# Preserve the leading space of blank unified-diff context lines.
+part3/work/stage4/formal-stage4.patch whitespace=-blank-at-eol

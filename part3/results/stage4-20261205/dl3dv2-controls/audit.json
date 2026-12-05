@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "shared_r0": "0a45c450ecce33c2d594b7c8c1e2240ebf29f0844cfa7ccede1b46369f9cea3d",
+  "fixed_tests": 39,
+  "fixed_baseline_run": "dl3dv2-formal-20261205-01",
+  "runs": {
+    "real": {
+      "run_id": "dl3dv2-real-20261205-01",
+      "checkpoints": [
+        "0a45c450ecce33c2d594b7c8c1e2240ebf29f0844cfa7ccede1b46369f9cea3d",
+        "19dffd8d138d2df55ca0ef2fe7857ea5240eba94e59c5ec37a604c9244c62efa",
+        "4554b6ebf5d626354bdf79dc8bf29ab37ba8bb3df15c7623105801dac5dce08c"
+      ]
+    },
+    "confidence": {
+      "run_id": "dl3dv2-confidence-20261205-01",
+      "checkpoints": [
+        "0a45c450ecce33c2d594b7c8c1e2240ebf29f0844cfa7ccede1b46369f9cea3d",
+        "7e89828c12af3ef3b38baaa0d8630f4fbe9cfd4b8fc36db6ec60707b32f471fd",
+        "7766fc20048582a27de7e85d6e7a3876abf56d24a017aa9ad14e35a920f43c3c"
+      ]
+    }
+  }
+}

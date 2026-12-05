@@ -129,4 +129,4 @@ This work was made using the Waymo Open Dataset, provided by Waymo LLC under the
 
 ## Part 3 · Closed-loop generative reconstruction
 
-[Model setup and verification](part3/README.md)
+The project evaluates two rounds of Difix-guided Gaussian updates on DL3DV-2, Re10k-1, Waymo-405841 and Truck. DL3DV-2 also has a four-round experiment and a matched-step confidence control. [Part 3 code and run instructions](part3/README.md) · [Project summary](part3/results/SUMMARY.md) · [Final audit](part3/results/audit-summary.json)

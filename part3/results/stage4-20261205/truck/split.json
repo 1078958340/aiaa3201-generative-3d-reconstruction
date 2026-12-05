@@ -1,0 +1,1244 @@
+{
+  "run_id": "truck-formal-20261205-02",
+  "source": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/datasets/input/tandt_db.zip",
+  "download_mirror": "https://huggingface.co/camenduru/gaussian-splatting/resolve/main/tandt_db.zip?download=true",
+  "source_sha256": "d254ca6510100f17984e2647b0017ef89f35a9a8c0762dfcd4d45bffe9294e4d",
+  "protocol_sha256": "83d2a89cbe56d7ecef192e3c203f32b4035aa681592e9688647a2be4933c784b",
+  "source_size": [
+    979,
+    546
+  ],
+  "size": [
+    768,
+    432
+  ],
+  "resize": "Pillow RGB Lanczos",
+  "test": [
+    "000001.jpg",
+    "000009.jpg",
+    "000017.jpg",
+    "000025.jpg",
+    "000033.jpg",
+    "000041.jpg",
+    "000049.jpg",
+    "000057.jpg",
+    "000065.jpg",
+    "000073.jpg",
+    "000081.jpg",
+    "000089.jpg",
+    "000097.jpg",
+    "000105.jpg",
+    "000113.jpg",
+    "000121.jpg",
+    "000129.jpg",
+    "000137.jpg",
+    "000145.jpg",
+    "000153.jpg",
+    "000161.jpg",
+    "000169.jpg",
+    "000177.jpg",
+    "000185.jpg",
+    "000193.jpg",
+    "000201.jpg",
+    "000209.jpg",
+    "000217.jpg",
+    "000225.jpg",
+    "000233.jpg",
+    "000241.jpg",
+    "000249.jpg"
+  ],
+  "train": [
+    "000002.jpg",
+    "000003.jpg",
+    "000004.jpg",
+    "000005.jpg",
+    "000006.jpg",
+    "000007.jpg",
+    "000008.jpg",
+    "000010.jpg",
+    "000011.jpg",
+    "000012.jpg",
+    "000013.jpg",
+    "000014.jpg",
+    "000015.jpg",
+    "000016.jpg",
+    "000018.jpg",
+    "000019.jpg",
+    "000020.jpg",
+    "000021.jpg",
+    "000022.jpg",
+    "000023.jpg",
+    "000024.jpg",
+    "000026.jpg",
+    "000027.jpg",
+    "000028.jpg",
+    "000029.jpg",
+    "000030.jpg",
+    "000031.jpg",
+    "000032.jpg",
+    "000034.jpg",
+    "000035.jpg",
+    "000036.jpg",
+    "000037.jpg",
+    "000038.jpg",
+    "000039.jpg",
+    "000040.jpg",
+    "000042.jpg",
+    "000043.jpg",
+    "000044.jpg",
+    "000045.jpg",
+    "000046.jpg",
+    "000047.jpg",
+    "000048.jpg",
+    "000050.jpg",
+    "000051.jpg",
+    "000052.jpg",
+    "000053.jpg",
+    "000054.jpg",
+    "000055.jpg",
+    "000056.jpg",
+    "000058.jpg",
+    "000059.jpg",
+    "000060.jpg",
+    "000061.jpg",
+    "000062.jpg",
+    "000063.jpg",
+    "000064.jpg",
+    "000066.jpg",
+    "000067.jpg",
+    "000068.jpg",
+    "000069.jpg",
+    "000070.jpg",
+    "000071.jpg",
+    "000072.jpg",
+    "000074.jpg",
+    "000075.jpg",
+    "000076.jpg",
+    "000077.jpg",
+    "000078.jpg",
+    "000079.jpg",
+    "000080.jpg",
+    "000082.jpg",
+    "000083.jpg",
+    "000084.jpg",
+    "000085.jpg",
+    "000086.jpg",
+    "000087.jpg",
+    "000088.jpg",
+    "000090.jpg",
+    "000091.jpg",
+    "000092.jpg",
+    "000093.jpg",
+    "000094.jpg",
+    "000095.jpg",
+    "000096.jpg",
+    "000098.jpg",
+    "000099.jpg",
+    "000100.jpg",
+    "000101.jpg",
+    "000102.jpg",
+    "000103.jpg",
+    "000104.jpg",
+    "000106.jpg",
+    "000107.jpg",
+    "000108.jpg",
+    "000109.jpg",
+    "000110.jpg",
+    "000111.jpg",
+    "000112.jpg",
+    "000114.jpg",
+    "000115.jpg",
+    "000116.jpg",
+    "000117.jpg",
+    "000118.jpg",
+    "000119.jpg",
+    "000120.jpg",
+    "000122.jpg",
+    "000123.jpg",
+    "000124.jpg",
+    "000125.jpg",
+    "000126.jpg",
+    "000127.jpg",
+    "000128.jpg",
+    "000130.jpg",
+    "000131.jpg",
+    "000132.jpg",
+    "000133.jpg",
+    "000134.jpg",
+    "000135.jpg",
+    "000136.jpg",
+    "000138.jpg",
+    "000139.jpg",
+    "000140.jpg",
+    "000141.jpg",
+    "000142.jpg",
+    "000143.jpg",
+    "000144.jpg",
+    "000146.jpg",
+    "000147.jpg",
+    "000148.jpg",
+    "000149.jpg",
+    "000150.jpg",
+    "000151.jpg",
+    "000152.jpg",
+    "000154.jpg",
+    "000155.jpg",
+    "000156.jpg",
+    "000157.jpg",
+    "000158.jpg",
+    "000159.jpg",
+    "000160.jpg",
+    "000162.jpg",
+    "000163.jpg",
+    "000164.jpg",
+    "000165.jpg",
+    "000166.jpg",
+    "000167.jpg",
+    "000168.jpg",
+    "000170.jpg",
+    "000171.jpg",
+    "000172.jpg",
+    "000173.jpg",
+    "000174.jpg",
+    "000175.jpg",
+    "000176.jpg",
+    "000178.jpg",
+    "000179.jpg",
+    "000180.jpg",
+    "000181.jpg",
+    "000182.jpg",
+    "000183.jpg",
+    "000184.jpg",
+    "000186.jpg",
+    "000187.jpg",
+    "000188.jpg",
+    "000189.jpg",
+    "000190.jpg",
+    "000191.jpg",
+    "000192.jpg",
+    "000194.jpg",
+    "000195.jpg",
+    "000196.jpg",
+    "000197.jpg",
+    "000198.jpg",
+    "000199.jpg",
+    "000200.jpg",
+    "000202.jpg",
+    "000203.jpg",
+    "000204.jpg",
+    "000205.jpg",
+    "000206.jpg",
+    "000207.jpg",
+    "000208.jpg",
+    "000210.jpg",
+    "000211.jpg",
+    "000212.jpg",
+    "000213.jpg",
+    "000214.jpg",
+    "000215.jpg",
+    "000216.jpg",
+    "000218.jpg",
+    "000219.jpg",
+    "000220.jpg",
+    "000221.jpg",
+    "000222.jpg",
+    "000223.jpg",
+    "000224.jpg",
+    "000226.jpg",
+    "000227.jpg",
+    "000228.jpg",
+    "000229.jpg",
+    "000230.jpg",
+    "000231.jpg",
+    "000232.jpg",
+    "000234.jpg",
+    "000235.jpg",
+    "000236.jpg",
+    "000237.jpg",
+    "000238.jpg",
+    "000239.jpg",
+    "000240.jpg",
+    "000242.jpg",
+    "000243.jpg",
+    "000244.jpg",
+    "000245.jpg",
+    "000246.jpg",
+    "000247.jpg",
+    "000248.jpg",
+    "000250.jpg",
+    "000251.jpg"
+  ],
+  "sparse": [
+    "000002.jpg",
+    "000006.jpg",
+    "000010.jpg",
+    "000015.jpg",
+    "000019.jpg",
+    "000023.jpg",
+    "000027.jpg",
+    "000032.jpg",
+    "000036.jpg",
+    "000040.jpg",
+    "000044.jpg",
+    "000048.jpg",
+    "000053.jpg",
+    "000056.jpg",
+    "000061.jpg",
+    "000066.jpg",
+    "000070.jpg",
+    "000074.jpg",
+    "000078.jpg",
+    "000082.jpg",
+    "000086.jpg",
+    "000091.jpg",
+    "000095.jpg",
+    "000099.jpg",
+    "000103.jpg",
+    "000108.jpg",
+    "000112.jpg",
+    "000116.jpg",
+    "000120.jpg",
+    "000124.jpg",
+    "000128.jpg",
+    "000133.jpg",
+    "000138.jpg",
+    "000141.jpg",
+    "000146.jpg",
+    "000150.jpg",
+    "000154.jpg",
+    "000158.jpg",
+    "000162.jpg",
+    "000167.jpg",
+    "000171.jpg",
+    "000175.jpg",
+    "000179.jpg",
+    "000183.jpg",
+    "000188.jpg",
+    "000192.jpg",
+    "000196.jpg",
+    "000200.jpg",
+    "000205.jpg",
+    "000208.jpg",
+    "000213.jpg",
+    "000218.jpg",
+    "000221.jpg",
+    "000226.jpg",
+    "000230.jpg",
+    "000234.jpg",
+    "000238.jpg",
+    "000243.jpg",
+    "000247.jpg",
+    "000251.jpg"
+  ],
+  "sparse_images_sha256": {
+    "000002.png": "87e8b8604ddbda65dc161d087ef663a2b5f33c96ce55fa69322e88d6717b3389",
+    "000006.png": "0df9dbd89729e9f0ae0f071cc76f7efaf6a2ad6ce893aa300b637cfc54efe702",
+    "000010.png": "869aac91d8fd148a43c68771ea7c4c2c140bf03d4070c5ef308fe6c012228900",
+    "000015.png": "2f24c30cf3e27bf2075ebc8d5b3049b2db4bd0dbefcbc5d8d51084bae988a565",
+    "000019.png": "da1bec7f2b47d4672e47aa23b002eed73d59d3470872aa06ab71a5664c689009",
+    "000023.png": "13daf4b912866919c77d42d4de5051a41ccbdf68d66cc9fe93b3a9374d9ba98d",
+    "000027.png": "df8045a34616320986f6daf5b46187090b588055cfa4184f08479e82fe35e099",
+    "000032.png": "81a3ad88e8b305d20d71d8cfad3e8886e57f0750f7f475202eb2ebd37848baae",
+    "000036.png": "236845d3d5d6a760f345f9ae69594a1b404bb281fd46a52b4edc6af7fab8dab1",
+    "000040.png": "351f62fa55b70bfc897e28b6d7ac90e4eeb50d8aca3fafa9ae75cf97c558de8a",
+    "000044.png": "71cdb7dad9f8711f1cabe1dc607358d8e270f559ad62864884c6828601def72a",
+    "000048.png": "11c597fa175a26d97b26f942137122de11f67d22fcd8f425744461aa19011152",
+    "000053.png": "4a5d8d1febbfe7adef64218c0f3cb1fb45b89c056b6595b11af77554d8dbdfc8",
+    "000056.png": "eb77bcddda9708261023b2c097fa5e5f9fa909cb8643a7f5048dc4ea6bc9a938",
+    "000061.png": "6cc2f5126141789514007a1c4212fc543438d79c05c7a79fffebe6e6680c14fa",
+    "000066.png": "7e891552c96d0fedf283e620df9d5586ec2fd025a546ccfa1b7bee9258a10044",
+    "000070.png": "63913e081b1dcd9627d1674c0e3709f861ac1b7cc61276f0e49ab8c50cf0c7a4",
+    "000074.png": "da067bd17bd0a490a78a1d93fbf4263225e57c58c93835dabc933c8c1a3869f2",
+    "000078.png": "327f6d36182cf3c4304090e1db4110d5cd9deadae31a001e033445cee27a2719",
+    "000082.png": "c4231a4c3f15cf0fa32f6fe24c778d7b691fd938971b60cb8b18e3f573766f77",
+    "000086.png": "6976b6e614a16dd7cc4838c0a17e500fff30ccd67154128a1eff40450af0e1b4",
+    "000091.png": "7ed272e2468c98ccb8e7a8fb02e8da580f0d8015f571bbdb94cb4cfdc3941909",
+    "000095.png": "ff841b9c8ccc9bd9ac6154f679e1aaec215a6e5ee33ff2edbab6e5dbb55aaf4f",
+    "000099.png": "2688f96ed23f21a0a074a0c08f72a85079ba45daa4863e7141e3b497428df360",
+    "000103.png": "a42c31f39b458e2d433a26be88b77f716cea31a9bebe39f77a182bab2c2ad6a5",
+    "000108.png": "2684a7526d1739a5d6a5ee54b1d36befac83caab2cb2e6253a2f88394e6cc69a",
+    "000112.png": "7c1c9337a06b2e8f72f847929beae3c2a7d46e1b84b55ab3c812c8bff246eee2",
+    "000116.png": "e894436f8573acf19c36075bcafc04c8358889b11c4d8fe8a2d0bca80aa8be99",
+    "000120.png": "ff98838bdc3fc3232fc0e70bcd31d08c4368ca39e8014530e19eda9fa41a37e8",
+    "000124.png": "000aaf22d1b52b178007bbfcf22954a64a88a26f08706ff26c8876bf658ef9ba",
+    "000128.png": "7fce1d66322c00331d27c4e609e6e498069ea05fcbaa231c9ca8b8da056e364c",
+    "000133.png": "e14dd2aaeaf8162b4f59999790badffeb42e3c44d4a91d9e3fb196296b5a4176",
+    "000138.png": "495d429036c3ad8788a40f674d211890632139bea81451c9e41d841ac711f4a8",
+    "000141.png": "34f17e7d5c8031467464f6a29b2f91710f62ccd2e7c7fd5b63643d858281df88",
+    "000146.png": "dd7e59aaac9d5ee48735d8fbe159b52fa2ccbdf85d8c20f8b36b410261f9f6ed",
+    "000150.png": "449236ec287d110587d14fa40bd2d56ffa266ad0ec8f3f3619b833fbd851cc85",
+    "000154.png": "d09aa12c165f95e994c98045d477c211b01240ade87a1f33159bcf4cd9098ab6",
+    "000158.png": "6037be83706829091b7bc94e5d3f4d41af768f9985066769fe427ab7d9627f7d",
+    "000162.png": "e02f54d2c97eecf71a0692525b4f63d96fba98de23adfe8049c6ff363724f72d",
+    "000167.png": "09834f0464dedf45c17005faee28d53ae9dbf77e887a028b1195d6cbd6e47594",
+    "000171.png": "1f8de5b8ab98ff6d61b330beace96d1c5407ac06bda15c5f9d15d8982768e812",
+    "000175.png": "a76dac6f22453633d26c5e733ca75bb7e5c358e1bdf3515e19c5b279d93ae8ac",
+    "000179.png": "5936ff639bac109b83d76b8118fbdd27a0f3e992d3a8b9e32454d6187d186a36",
+    "000183.png": "cd5bca0626a57f35452802c7d468c54c846159a5e827993700ba481caa9b93c7",
+    "000188.png": "a19c0985a0acb87e7c4631e96aad6fc8d61f4450822d6bbead41fcfa003a8139",
+    "000192.png": "826da20426c6327ce7405009ae4252a7aec7edfacbdc33b0f6be2d74eae1b3e0",
+    "000196.png": "5195cd39dffca7054282edaa3297e43a03150362e310c73e4e5562c1b4d7b43a",
+    "000200.png": "0b865c8a57d401e65d2e0fa7527517384c1ec9bb2e0bf489659dc6f49fbe1156",
+    "000205.png": "a248f5157e58e99a0d124383d6caa68f8f48bb058183ca5394730719b342bf9c",
+    "000208.png": "500694f8cbfdc08624ae68ed913c8e8a0c083dccc564774b18cf2bb286eb911d",
+    "000213.png": "2be59e39bca85fbc9e65f8f23c452ce30b8b37b27785b52ba04cf8310a82ac8d",
+    "000218.png": "e1a328cb7d9d42cfba88f39ff3c174a5621580f7cba02051dd0859178a8b76ba",
+    "000221.png": "e5c6a65498d3e5d0f8ccd35db6124dfe6d9d47c9519572e9750f0b28ec596b6a",
+    "000226.png": "21f5bb4c52958c0a3d1fbc2f0f9767bc43ad56f20d75616e75df4d3675066382",
+    "000230.png": "cf3456d72bb66a63623ead71d99bb4cf6725d55917a48034da78c6f78f9145cd",
+    "000234.png": "7e5e0f7aea5e986d77d30a14f7abab24d62a897f22be47868dff46c4f33ba3a1",
+    "000238.png": "6978a40e7b13d4dd68f8b1f8b0e2c1022fcf97888db91fc12dcd38caafbfd054",
+    "000243.png": "d054bf1f6fc2fa28a08c7982de9249adb4ed926c833352187d477eddc6c5c24d",
+    "000247.png": "03bbb7c35866f7b7d42e87db467c9c956e32806002db78b5caef75457834f0b9",
+    "000251.png": "65424f8463eeeec91df930293c7c932e5c49f1217245e9de0b45746f8498b2d2"
+  },
+  "sfm_images_sha256": {
+    "000002.jpg": "fb9ff085527b1e5d2c8b3b9f2c1bac3fc1161b7156f45b97496784ec1e15b662",
+    "000006.jpg": "886fc8237663df03e1702ec30a9e5d8c7a6bf775ffc1c0ae7f55f8547975e273",
+    "000010.jpg": "bb7f15f212ba706e85fd640fea86ebce15d5c078aa5ac0e1e69568751f837ba5",
+    "000015.jpg": "694f9f750bdcde664ba629b941b8b29c803611c690b154ed23078466a9cc73d7",
+    "000019.jpg": "4682436344a8bdb2bc88acc598503102f8084ff0ef671e1ded10536d00223c08",
+    "000023.jpg": "56073d92efb2e4f04cb54bfcfd6ac5046aa3e944aa6e0cdb889c0755ffb59220",
+    "000027.jpg": "0320a593e344fd310fab8bcbd1ae7bda0fc8904748a34cc7ef2f6f0e1e9ea05d",
+    "000032.jpg": "d36d687811bf49e3a116d487ff3bf60b82e7823f0c42d1c025cfecb45fe5a806",
+    "000036.jpg": "918cb9a496374fcdc8a15b1837216738241885e3a551f8aca56731e26cb33315",
+    "000040.jpg": "9bc60cd27f9331ff5ed933bb11f7614a6be97596bd574035ca68fdde06222666",
+    "000044.jpg": "2a3e51f7cb4ea430f1d33e6d7a0b045606c53d0f2c8ac0c139d554fe7af7e77d",
+    "000048.jpg": "1e98d1cc12f352f21dc88758296c4309209f4897c6ae8501a3184f79b176a152",
+    "000053.jpg": "f2e36d89329ed70a597c554a188ae0f7af5c650165b711ab758d027b692cf98c",
+    "000056.jpg": "5e279f8eec2723f6ac0d0f6c36875a02425681f3e3e64b2b030104a4272ed999",
+    "000061.jpg": "6919a20664782c83763234cd931f8f518ccdf119145049c124d6a32a1de13582",
+    "000066.jpg": "9ab1c60a4e466d578bccd43a97a743c0f2583eb6f69422de1345069500fe3e9a",
+    "000070.jpg": "cddcb0e3d98aecb69f5a1ff9aaedd698e6faff3d6c30fbf01b9602d7c6f77ab0",
+    "000074.jpg": "a620efeb4084bea2043112b2ba6ba449f5fa231ec4b960a86cf153b85d4759d7",
+    "000078.jpg": "ad4d2fd9853330f5097ea53483dd96158be0e0eec2ee85228b99eda23794f1b7",
+    "000082.jpg": "5da059fcc506b6b1eeb9dc571d10f1d0c468e6ebc4aaa7d705061375900b354e",
+    "000086.jpg": "8360b24f2da76b3e6cd53fcdc4218b06ec10df8c386251ee1dc8a9a09d72feaa",
+    "000091.jpg": "4bd51b978664b51551a168a937e6798d40b1240d4affe6a874552ccb5a42c724",
+    "000095.jpg": "abdaafcb430bd2ae6e6ea9c974c1d5abe9cb36316ab545d5ecc0373e0b4229b7",
+    "000099.jpg": "5ffa9cd82ec39c4a447dca3de4fad28458af84960624f7ebbd76e5c815307574",
+    "000103.jpg": "361d74e0793d5985a726f46ffac3fe7a32f10e27c5373e0f3b69c30ef4265fb4",
+    "000108.jpg": "65f3477f1bc53e4a3b75cba59119e89cba3da2d442d9d16a2cefdf36dfbc035d",
+    "000112.jpg": "ec96a714b9330a5ffb1978afc87faa351293a25833f128424a0b93f10d01b383",
+    "000116.jpg": "0566c0fcbb396616ae543f5a1f97d4e5953ac23fbe8b10fa8b34d049e58999c4",
+    "000120.jpg": "4d23f7748aa4fbec5b338b68b3182534eb337cce3d1eacc3a4484f2555ef8cce",
+    "000124.jpg": "8fca7ed7082d5c8dd3627cdf65bcaf555f0e93e40a677baf1673c72c18ffcd1c",
+    "000128.jpg": "2026e6afd53780e482adf468aad1f6675a5a6b82fb706e7e954e7896bb36cfb9",
+    "000133.jpg": "77060c5ecc26ad02bbe260ca3bc0da9bc5cf80e96c64bda800ed383f9b883c63",
+    "000138.jpg": "b20b352497199e4e00193c6550682a74628b589cfc40eb5306eb9a025f4fd549",
+    "000141.jpg": "700c74660225b741b54cc00f8878f08ea2e9e32b13fea70b93855a965bcea8fc",
+    "000146.jpg": "39db4833deb70874b0f5220937f8f5b7d593139c86f0891951accb6c59049aa9",
+    "000150.jpg": "338acb202a72adba1e1f259bb6de70671528d8a1bb882517ab14b44518f5c7c2",
+    "000154.jpg": "6f30f8cc4e542fecfd81d0fdac7dbd797c2efc166fa68b51b1be1244bdc0c517",
+    "000158.jpg": "2a0fcf56792336f0c29b7a28ad84b6e17d21c0ffe237306bcfef0082dc080f48",
+    "000162.jpg": "d3d2e79de8ca7c1e485ddb4b561a3bab6f917b7d872e5a8e61cf2daa251dc510",
+    "000167.jpg": "22db4b94bd0ad9ccf2bc5a053b25cad951773bdefc759e3e4a93e1921c8a6dd3",
+    "000171.jpg": "b0ef4745d28f8e5ec4fb33899434c8fec8a2d2a84762b750e3ce3866fdb7bf5b",
+    "000175.jpg": "537260bfb79cc794543ac7b9b7db7032fc07d20e8ced3f8b081b9b5194fedd9e",
+    "000179.jpg": "5f31efd8d4dbd00b79efd3ea7580a14b9e9b1cca44f07c69918d28efe883e5c8",
+    "000183.jpg": "77e8e4ce5a66bc152c14a119084ee8283e09b77e09d434d9c71b052f0481042b",
+    "000188.jpg": "866d2e1885135771ce39c20cf9e64d1403d42729dc4a7c60f889af4e659e69aa",
+    "000192.jpg": "2eed89d1bede9a1f14efbbb9ad92e02b051954e40a2ff13a8a69a70f590e717f",
+    "000196.jpg": "85a249635a87757d5781e36388899ed6912d45bb64189259a28052b5b901d554",
+    "000200.jpg": "bbee5c2ab139b1debcc46ed37dcada514eacbf21e98b037f5891c653cf17d894",
+    "000205.jpg": "cb7bad9f0e23e1a9fc58661e72c79d84b937772b86f80610f0f4a6c5647ab96c",
+    "000208.jpg": "2468e02846b31b72b5647bb6516b9e4acada6d0554179b0ea48777df7b011bf7",
+    "000213.jpg": "bda60b15657fce77f949272f719f09a8dca6719618366c54285f6c351fe95cb9",
+    "000218.jpg": "beff3d07c200ec7c39797526be3290bb80a79aeec7a19bc80720fd74393c119b",
+    "000221.jpg": "565c0037d588a9c704158dc0d62c0589da6884893c15cb60b45bb1a279891d6b",
+    "000226.jpg": "cd9aeaac8a3a94d111e2b71b2cbc3b84fd6b5775ecaa6c5923324209596c7ae6",
+    "000230.jpg": "27e1dc42d5ab382a33eac2ef1b5d8a3794f802d8e174be492c53d3aefb77b5a1",
+    "000234.jpg": "233b383ab558388cb507744ceb16196569b4a3a6a371ddde20b73bed09a1e8a8",
+    "000238.jpg": "b73f7a369defff35c458ce5fcff0fa4de9ad2fb4c2f0d9aaedee647bc2df9095",
+    "000243.jpg": "4920c52da0f82cb18cecaaffc0598a61d4a59ceea1bbdbae1f31c412e9b20712",
+    "000247.jpg": "1ca359dfe19c631638c1f020e7e72750a9057ab259ff8008f311645de9afc57d",
+    "000251.jpg": "76164dcbe913380f29eab50648b4a0bf5afce19954b9e0f6a186c416e000f8a1"
+  },
+  "candidate_sampling": [
+    {
+      "count": 60,
+      "images": [
+        "000002.jpg",
+        "000006.jpg",
+        "000010.jpg",
+        "000015.jpg",
+        "000019.jpg",
+        "000023.jpg",
+        "000027.jpg",
+        "000032.jpg",
+        "000036.jpg",
+        "000040.jpg",
+        "000044.jpg",
+        "000048.jpg",
+        "000053.jpg",
+        "000056.jpg",
+        "000061.jpg",
+        "000066.jpg",
+        "000070.jpg",
+        "000074.jpg",
+        "000078.jpg",
+        "000082.jpg",
+        "000086.jpg",
+        "000091.jpg",
+        "000095.jpg",
+        "000099.jpg",
+        "000103.jpg",
+        "000108.jpg",
+        "000112.jpg",
+        "000116.jpg",
+        "000120.jpg",
+        "000124.jpg",
+        "000128.jpg",
+        "000133.jpg",
+        "000138.jpg",
+        "000141.jpg",
+        "000146.jpg",
+        "000150.jpg",
+        "000154.jpg",
+        "000158.jpg",
+        "000162.jpg",
+        "000167.jpg",
+        "000171.jpg",
+        "000175.jpg",
+        "000179.jpg",
+        "000183.jpg",
+        "000188.jpg",
+        "000192.jpg",
+        "000196.jpg",
+        "000200.jpg",
+        "000205.jpg",
+        "000208.jpg",
+        "000213.jpg",
+        "000218.jpg",
+        "000221.jpg",
+        "000226.jpg",
+        "000230.jpg",
+        "000234.jpg",
+        "000238.jpg",
+        "000243.jpg",
+        "000247.jpg",
+        "000251.jpg"
+      ],
+      "pairs": [
+        {
+          "left": "000002.jpg",
+          "right": "000006.jpg",
+          "mutual_matches": 1266,
+          "inliers": 1230
+        },
+        {
+          "left": "000006.jpg",
+          "right": "000010.jpg",
+          "mutual_matches": 432,
+          "inliers": 416
+        },
+        {
+          "left": "000010.jpg",
+          "right": "000015.jpg",
+          "mutual_matches": 256,
+          "inliers": 243
+        },
+        {
+          "left": "000015.jpg",
+          "right": "000019.jpg",
+          "mutual_matches": 368,
+          "inliers": 353
+        },
+        {
+          "left": "000019.jpg",
+          "right": "000023.jpg",
+          "mutual_matches": 183,
+          "inliers": 169
+        },
+        {
+          "left": "000023.jpg",
+          "right": "000027.jpg",
+          "mutual_matches": 57,
+          "inliers": 44
+        },
+        {
+          "left": "000027.jpg",
+          "right": "000032.jpg",
+          "mutual_matches": 69,
+          "inliers": 51
+        },
+        {
+          "left": "000032.jpg",
+          "right": "000036.jpg",
+          "mutual_matches": 57,
+          "inliers": 47
+        },
+        {
+          "left": "000036.jpg",
+          "right": "000040.jpg",
+          "mutual_matches": 98,
+          "inliers": 81
+        },
+        {
+          "left": "000040.jpg",
+          "right": "000044.jpg",
+          "mutual_matches": 224,
+          "inliers": 205
+        },
+        {
+          "left": "000044.jpg",
+          "right": "000048.jpg",
+          "mutual_matches": 90,
+          "inliers": 79
+        },
+        {
+          "left": "000048.jpg",
+          "right": "000053.jpg",
+          "mutual_matches": 35,
+          "inliers": 21
+        },
+        {
+          "left": "000053.jpg",
+          "right": "000056.jpg",
+          "mutual_matches": 42,
+          "inliers": 37
+        },
+        {
+          "left": "000056.jpg",
+          "right": "000061.jpg",
+          "mutual_matches": 16,
+          "inliers": 12
+        },
+        {
+          "left": "000061.jpg",
+          "right": "000066.jpg",
+          "mutual_matches": 37,
+          "inliers": 31
+        },
+        {
+          "left": "000066.jpg",
+          "right": "000070.jpg",
+          "mutual_matches": 10,
+          "inliers": 7
+        },
+        {
+          "left": "000070.jpg",
+          "right": "000074.jpg",
+          "mutual_matches": 55,
+          "inliers": 35
+        },
+        {
+          "left": "000074.jpg",
+          "right": "000078.jpg",
+          "mutual_matches": 68,
+          "inliers": 48
+        },
+        {
+          "left": "000078.jpg",
+          "right": "000082.jpg",
+          "mutual_matches": 359,
+          "inliers": 330
+        },
+        {
+          "left": "000082.jpg",
+          "right": "000086.jpg",
+          "mutual_matches": 129,
+          "inliers": 103
+        },
+        {
+          "left": "000086.jpg",
+          "right": "000091.jpg",
+          "mutual_matches": 35,
+          "inliers": 26
+        },
+        {
+          "left": "000091.jpg",
+          "right": "000095.jpg",
+          "mutual_matches": 51,
+          "inliers": 43
+        },
+        {
+          "left": "000095.jpg",
+          "right": "000099.jpg",
+          "mutual_matches": 61,
+          "inliers": 51
+        },
+        {
+          "left": "000099.jpg",
+          "right": "000103.jpg",
+          "mutual_matches": 228,
+          "inliers": 211
+        },
+        {
+          "left": "000103.jpg",
+          "right": "000108.jpg",
+          "mutual_matches": 137,
+          "inliers": 124
+        },
+        {
+          "left": "000108.jpg",
+          "right": "000112.jpg",
+          "mutual_matches": 56,
+          "inliers": 43
+        },
+        {
+          "left": "000112.jpg",
+          "right": "000116.jpg",
+          "mutual_matches": 69,
+          "inliers": 55
+        },
+        {
+          "left": "000116.jpg",
+          "right": "000120.jpg",
+          "mutual_matches": 241,
+          "inliers": 225
+        },
+        {
+          "left": "000120.jpg",
+          "right": "000124.jpg",
+          "mutual_matches": 73,
+          "inliers": 55
+        },
+        {
+          "left": "000124.jpg",
+          "right": "000128.jpg",
+          "mutual_matches": 62,
+          "inliers": 51
+        },
+        {
+          "left": "000128.jpg",
+          "right": "000133.jpg",
+          "mutual_matches": 117,
+          "inliers": 95
+        },
+        {
+          "left": "000133.jpg",
+          "right": "000138.jpg",
+          "mutual_matches": 144,
+          "inliers": 119
+        },
+        {
+          "left": "000138.jpg",
+          "right": "000141.jpg",
+          "mutual_matches": 160,
+          "inliers": 145
+        },
+        {
+          "left": "000141.jpg",
+          "right": "000146.jpg",
+          "mutual_matches": 29,
+          "inliers": 23
+        },
+        {
+          "left": "000146.jpg",
+          "right": "000150.jpg",
+          "mutual_matches": 80,
+          "inliers": 58
+        },
+        {
+          "left": "000150.jpg",
+          "right": "000154.jpg",
+          "mutual_matches": 77,
+          "inliers": 49
+        },
+        {
+          "left": "000154.jpg",
+          "right": "000158.jpg",
+          "mutual_matches": 21,
+          "inliers": 13
+        },
+        {
+          "left": "000158.jpg",
+          "right": "000162.jpg",
+          "mutual_matches": 28,
+          "inliers": 22
+        },
+        {
+          "left": "000162.jpg",
+          "right": "000167.jpg",
+          "mutual_matches": 12,
+          "inliers": 7
+        },
+        {
+          "left": "000167.jpg",
+          "right": "000171.jpg",
+          "mutual_matches": 39,
+          "inliers": 32
+        },
+        {
+          "left": "000171.jpg",
+          "right": "000175.jpg",
+          "mutual_matches": 101,
+          "inliers": 84
+        },
+        {
+          "left": "000175.jpg",
+          "right": "000179.jpg",
+          "mutual_matches": 56,
+          "inliers": 44
+        },
+        {
+          "left": "000179.jpg",
+          "right": "000183.jpg",
+          "mutual_matches": 15,
+          "inliers": 9
+        },
+        {
+          "left": "000183.jpg",
+          "right": "000188.jpg",
+          "mutual_matches": 16,
+          "inliers": 12
+        },
+        {
+          "left": "000188.jpg",
+          "right": "000192.jpg",
+          "mutual_matches": 19,
+          "inliers": 16
+        },
+        {
+          "left": "000192.jpg",
+          "right": "000196.jpg",
+          "mutual_matches": 19,
+          "inliers": 12
+        },
+        {
+          "left": "000196.jpg",
+          "right": "000200.jpg",
+          "mutual_matches": 178,
+          "inliers": 161
+        },
+        {
+          "left": "000200.jpg",
+          "right": "000205.jpg",
+          "mutual_matches": 145,
+          "inliers": 136
+        },
+        {
+          "left": "000205.jpg",
+          "right": "000208.jpg",
+          "mutual_matches": 113,
+          "inliers": 96
+        },
+        {
+          "left": "000208.jpg",
+          "right": "000213.jpg",
+          "mutual_matches": 144,
+          "inliers": 125
+        },
+        {
+          "left": "000213.jpg",
+          "right": "000218.jpg",
+          "mutual_matches": 126,
+          "inliers": 116
+        },
+        {
+          "left": "000218.jpg",
+          "right": "000221.jpg",
+          "mutual_matches": 124,
+          "inliers": 115
+        },
+        {
+          "left": "000221.jpg",
+          "right": "000226.jpg",
+          "mutual_matches": 11,
+          "inliers": 7
+        },
+        {
+          "left": "000226.jpg",
+          "right": "000230.jpg",
+          "mutual_matches": 44,
+          "inliers": 30
+        },
+        {
+          "left": "000230.jpg",
+          "right": "000234.jpg",
+          "mutual_matches": 24,
+          "inliers": 15
+        },
+        {
+          "left": "000234.jpg",
+          "right": "000238.jpg",
+          "mutual_matches": 292,
+          "inliers": 261
+        },
+        {
+          "left": "000238.jpg",
+          "right": "000243.jpg",
+          "mutual_matches": 16,
+          "inliers": 9
+        },
+        {
+          "left": "000243.jpg",
+          "right": "000247.jpg",
+          "mutual_matches": 127,
+          "inliers": 114
+        },
+        {
+          "left": "000247.jpg",
+          "right": "000251.jpg",
+          "mutual_matches": 151,
+          "inliers": 135
+        }
+      ],
+      "min_inliers": 7,
+      "supported_fraction": 0.9491525423728814
+    }
+  ],
+  "selected_pairs": [
+    {
+      "left": "000002.jpg",
+      "right": "000006.jpg",
+      "mutual_matches": 1266,
+      "inliers": 1230
+    },
+    {
+      "left": "000006.jpg",
+      "right": "000010.jpg",
+      "mutual_matches": 432,
+      "inliers": 416
+    },
+    {
+      "left": "000010.jpg",
+      "right": "000015.jpg",
+      "mutual_matches": 256,
+      "inliers": 243
+    },
+    {
+      "left": "000015.jpg",
+      "right": "000019.jpg",
+      "mutual_matches": 368,
+      "inliers": 353
+    },
+    {
+      "left": "000019.jpg",
+      "right": "000023.jpg",
+      "mutual_matches": 183,
+      "inliers": 169
+    },
+    {
+      "left": "000023.jpg",
+      "right": "000027.jpg",
+      "mutual_matches": 57,
+      "inliers": 44
+    },
+    {
+      "left": "000027.jpg",
+      "right": "000032.jpg",
+      "mutual_matches": 69,
+      "inliers": 51
+    },
+    {
+      "left": "000032.jpg",
+      "right": "000036.jpg",
+      "mutual_matches": 57,
+      "inliers": 47
+    },
+    {
+      "left": "000036.jpg",
+      "right": "000040.jpg",
+      "mutual_matches": 98,
+      "inliers": 81
+    },
+    {
+      "left": "000040.jpg",
+      "right": "000044.jpg",
+      "mutual_matches": 224,
+      "inliers": 205
+    },
+    {
+      "left": "000044.jpg",
+      "right": "000048.jpg",
+      "mutual_matches": 90,
+      "inliers": 79
+    },
+    {
+      "left": "000048.jpg",
+      "right": "000053.jpg",
+      "mutual_matches": 35,
+      "inliers": 21
+    },
+    {
+      "left": "000053.jpg",
+      "right": "000056.jpg",
+      "mutual_matches": 42,
+      "inliers": 37
+    },
+    {
+      "left": "000056.jpg",
+      "right": "000061.jpg",
+      "mutual_matches": 16,
+      "inliers": 12
+    },
+    {
+      "left": "000061.jpg",
+      "right": "000066.jpg",
+      "mutual_matches": 37,
+      "inliers": 31
+    },
+    {
+      "left": "000066.jpg",
+      "right": "000070.jpg",
+      "mutual_matches": 10,
+      "inliers": 7
+    },
+    {
+      "left": "000070.jpg",
+      "right": "000074.jpg",
+      "mutual_matches": 55,
+      "inliers": 35
+    },
+    {
+      "left": "000074.jpg",
+      "right": "000078.jpg",
+      "mutual_matches": 68,
+      "inliers": 48
+    },
+    {
+      "left": "000078.jpg",
+      "right": "000082.jpg",
+      "mutual_matches": 359,
+      "inliers": 330
+    },
+    {
+      "left": "000082.jpg",
+      "right": "000086.jpg",
+      "mutual_matches": 129,
+      "inliers": 103
+    },
+    {
+      "left": "000086.jpg",
+      "right": "000091.jpg",
+      "mutual_matches": 35,
+      "inliers": 26
+    },
+    {
+      "left": "000091.jpg",
+      "right": "000095.jpg",
+      "mutual_matches": 51,
+      "inliers": 43
+    },
+    {
+      "left": "000095.jpg",
+      "right": "000099.jpg",
+      "mutual_matches": 61,
+      "inliers": 51
+    },
+    {
+      "left": "000099.jpg",
+      "right": "000103.jpg",
+      "mutual_matches": 228,
+      "inliers": 211
+    },
+    {
+      "left": "000103.jpg",
+      "right": "000108.jpg",
+      "mutual_matches": 137,
+      "inliers": 124
+    },
+    {
+      "left": "000108.jpg",
+      "right": "000112.jpg",
+      "mutual_matches": 56,
+      "inliers": 43
+    },
+    {
+      "left": "000112.jpg",
+      "right": "000116.jpg",
+      "mutual_matches": 69,
+      "inliers": 55
+    },
+    {
+      "left": "000116.jpg",
+      "right": "000120.jpg",
+      "mutual_matches": 241,
+      "inliers": 225
+    },
+    {
+      "left": "000120.jpg",
+      "right": "000124.jpg",
+      "mutual_matches": 73,
+      "inliers": 55
+    },
+    {
+      "left": "000124.jpg",
+      "right": "000128.jpg",
+      "mutual_matches": 62,
+      "inliers": 51
+    },
+    {
+      "left": "000128.jpg",
+      "right": "000133.jpg",
+      "mutual_matches": 117,
+      "inliers": 95
+    },
+    {
+      "left": "000133.jpg",
+      "right": "000138.jpg",
+      "mutual_matches": 144,
+      "inliers": 119
+    },
+    {
+      "left": "000138.jpg",
+      "right": "000141.jpg",
+      "mutual_matches": 160,
+      "inliers": 145
+    },
+    {
+      "left": "000141.jpg",
+      "right": "000146.jpg",
+      "mutual_matches": 29,
+      "inliers": 23
+    },
+    {
+      "left": "000146.jpg",
+      "right": "000150.jpg",
+      "mutual_matches": 80,
+      "inliers": 58
+    },
+    {
+      "left": "000150.jpg",
+      "right": "000154.jpg",
+      "mutual_matches": 77,
+      "inliers": 49
+    },
+    {
+      "left": "000154.jpg",
+      "right": "000158.jpg",
+      "mutual_matches": 21,
+      "inliers": 13
+    },
+    {
+      "left": "000158.jpg",
+      "right": "000162.jpg",
+      "mutual_matches": 28,
+      "inliers": 22
+    },
+    {
+      "left": "000162.jpg",
+      "right": "000167.jpg",
+      "mutual_matches": 12,
+      "inliers": 7
+    },
+    {
+      "left": "000167.jpg",
+      "right": "000171.jpg",
+      "mutual_matches": 39,
+      "inliers": 32
+    },
+    {
+      "left": "000171.jpg",
+      "right": "000175.jpg",
+      "mutual_matches": 101,
+      "inliers": 84
+    },
+    {
+      "left": "000175.jpg",
+      "right": "000179.jpg",
+      "mutual_matches": 56,
+      "inliers": 44
+    },
+    {
+      "left": "000179.jpg",
+      "right": "000183.jpg",
+      "mutual_matches": 15,
+      "inliers": 9
+    },
+    {
+      "left": "000183.jpg",
+      "right": "000188.jpg",
+      "mutual_matches": 16,
+      "inliers": 12
+    },
+    {
+      "left": "000188.jpg",
+      "right": "000192.jpg",
+      "mutual_matches": 19,
+      "inliers": 16
+    },
+    {
+      "left": "000192.jpg",
+      "right": "000196.jpg",
+      "mutual_matches": 19,
+      "inliers": 12
+    },
+    {
+      "left": "000196.jpg",
+      "right": "000200.jpg",
+      "mutual_matches": 178,
+      "inliers": 161
+    },
+    {
+      "left": "000200.jpg",
+      "right": "000205.jpg",
+      "mutual_matches": 145,
+      "inliers": 136
+    },
+    {
+      "left": "000205.jpg",
+      "right": "000208.jpg",
+      "mutual_matches": 113,
+      "inliers": 96
+    },
+    {
+      "left": "000208.jpg",
+      "right": "000213.jpg",
+      "mutual_matches": 144,
+      "inliers": 125
+    },
+    {
+      "left": "000213.jpg",
+      "right": "000218.jpg",
+      "mutual_matches": 126,
+      "inliers": 116
+    },
+    {
+      "left": "000218.jpg",
+      "right": "000221.jpg",
+      "mutual_matches": 124,
+      "inliers": 115
+    },
+    {
+      "left": "000221.jpg",
+      "right": "000226.jpg",
+      "mutual_matches": 11,
+      "inliers": 7
+    },
+    {
+      "left": "000226.jpg",
+      "right": "000230.jpg",
+      "mutual_matches": 44,
+      "inliers": 30
+    },
+    {
+      "left": "000230.jpg",
+      "right": "000234.jpg",
+      "mutual_matches": 24,
+      "inliers": 15
+    },
+    {
+      "left": "000234.jpg",
+      "right": "000238.jpg",
+      "mutual_matches": 292,
+      "inliers": 261
+    },
+    {
+      "left": "000238.jpg",
+      "right": "000243.jpg",
+      "mutual_matches": 16,
+      "inliers": 9
+    },
+    {
+      "left": "000243.jpg",
+      "right": "000247.jpg",
+      "mutual_matches": 127,
+      "inliers": 114
+    },
+    {
+      "left": "000247.jpg",
+      "right": "000251.jpg",
+      "mutual_matches": 151,
+      "inliers": 135
+    }
+  ],
+  "opencv_version": "4.13.0",
+  "sift_seed": 0,
+  "sift_ratio": 0.75,
+  "fundamental_ransac_threshold_pixels": 1.5,
+  "fundamental_ransac_confidence": 0.999,
+  "sampling": "Uniform source-index targets including first and last eligible train image; nearest eligible image, earlier on ties."
+}

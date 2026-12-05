@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "through": "full",
+  "run_id": "truck-formal-20261205-02",
+  "registered": 60,
+  "points": 19561,
+  "sfm_seconds": 255.76273736599978,
+  "normalized_reference_center_rmse": 1.198862710868592,
+  "inlier_center_rmse": 0.0028175558562309037,
+  "alignment_inliers": 41,
+  "alignment_outliers": 19,
+  "seed": "cd80df2f7ea7a1919a9ec0a9b1a8d5ef407a3539ffe4b0c6dad24ad27f10a898",
+  "split": "42c4221a19402cd70191d16fbccb53e67a6188566c360763eb01a3b5e361dee8",
+  "fixed_tests": 32,
+  "checkpoints": [
+    "adf79340167f8a2cc1c53086e5bf4689b5228d741310c82b7f71817df6fffd17",
+    "6e99166b713974f6c0264a2debd953e0f63b52b54e7fc6f53905a61d8434119a",
+    "712258d42a00813afe93c2c69f0ba823a73101b3c885964e774593bec80aa9ab"
+  ],
+  "same_target_reloads": {
+    "r2": {
+      "v01": {
+        "mae_8bit": 0.0,
+        "psnr_db": null
+      },
+      "v02": {
+        "mae_8bit": 0.0,
+        "psnr_db": null
+      }
+    }
+  }
+}

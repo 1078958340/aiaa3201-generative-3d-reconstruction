@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "run_id": "dl3dv2-fourround-20261205-01",
+  "forked_from": "dl3dv2-formal-20261205-01",
+  "starting_round": 2,
+  "fixed_tests": 39,
+  "checkpoints": [
+    "0a45c450ecce33c2d594b7c8c1e2240ebf29f0844cfa7ccede1b46369f9cea3d",
+    "7870d74cb7d20c57db7893426370d93d00367396bca7a829357165647fed1fbb",
+    "f31b349463c7ae2039dc9f277eaca56809cef25fe677e535deca2a1fa7f4599e",
+    "f646909bbd5a0e129a5ab513faff74090099d95dd598588ee3ede61ee46c7991",
+    "4e3a9ab7f5fa1ecee714d5afc22f60cb7c5974e7bded551ec36dd9c729b42fb0"
+  ],
+  "same_target_reloads": {
+    "round3": {
+      "v01": {
+        "mae_8bit": 0.0,
+        "psnr_db": null
+      },
+      "v02": {
+        "mae_8bit": 0.0,
+        "psnr_db": null
+      }
+    },
+    "round4": {
+      "v01": {
+        "mae_8bit": 0.0,
+        "psnr_db": null
+      },
+      "v02": {
+        "mae_8bit": 0.0,
+        "psnr_db": null
+      }
+    }
+  }
+}

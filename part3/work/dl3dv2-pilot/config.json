@@ -1,0 +1,61 @@
+{
+  "scene": "DL3DV-2",
+  "part2_run": "run.fwuHtW",
+  "input_plan_sha256": "a379a28e299a7474fce9cdaca21574963e3aa20d42655c7439b88dd2eb7d2a4a",
+  "source_files_sha256": {
+    "model/hierarchy.ply": "2905dba7faf7de30d593542ef749f20dd2b84ef01fd23bf357854c8ab69d7c97",
+    "model/metadata.json": "1ba8dcceb219ffab78dcab1e04cfa2d6106ccfe61e9cee5d06bc7202d115c869",
+    "model/sparse/0/cameras.bin": "29bd964160abd9488452d57968caad6c9b3d800f66c7576cafcdad1341111f54",
+    "model/sparse/0/images.bin": "da690557d20a7847f2ef80c55c61224139db9d71ad6fe7f05c8b8f262237540a"
+  },
+  "training_images_sha256": {
+    "frame_00002.png": "f2b1e862ce183a9c4f361ad304883012791d09d6f424f6a0cc509a37abe65f58",
+    "frame_00032.png": "c15482c9f9f4cca9edb322ee058e2bd7531362e17225e3a7180406f6c9cbe222",
+    "frame_00062.png": "ede1fb87b8fe72b6b7b78b7222f86960eb060dc06a6f9d813e89ee4d27f1192c",
+    "frame_00092.png": "338220b2d356c8dae7bc4741e9f1c5ff2f9e6426d05b5ffd0b453c9b50525984",
+    "frame_00212.png": "d32c1f158807e46762ba39f8128b11f1c4b605c431861861fc2aceddb76f1a61",
+    "frame_00242.png": "55686b6936b3822e12286472778c228b7d858bd106ff2814d7dff7ab5d9e7ae7",
+    "frame_00272.png": "fe26b209ac39e8f70e763c4447691365666542fc25d959d393313a1a2c72c2c8",
+    "frame_00302.png": "a7c48421a57ae8c397027f592fe90185a723b5960328c0321665d5abdb05785f"
+  },
+  "num_gaussians": 29368,
+  "size": [256, 256],
+  "sh_degree": 3,
+  "virtual": {
+    "anchors": ["frame_00032.png", "frame_00062.png"],
+    "fraction": 0.5,
+    "reference": "frame_00032.png"
+  },
+  "raster": {
+    "near_plane": 0.2,
+    "far_plane": 10000000000.0,
+    "eps2d": 0.3,
+    "rasterize_mode": "classic",
+    "packed": false
+  },
+  "sanity": {
+    "min_psnr_db": 14.0,
+    "alpha_threshold": 0.5,
+    "min_alpha_coverage": 0.7
+  },
+  "difix": {
+    "source_commit": "c76edc595586e16732c91ddee82f3a6d83a8a9cc",
+    "model_revision": "d4830559772a5795c9d136302c5b197d6418d3fb",
+    "prompt": "remove degradation",
+    "timestep": 199,
+    "guidance_scale": 0.0,
+    "seed": 0
+  },
+  "training": {
+    "steps": 16,
+    "pseudo_weight": 0.2,
+    "learning_rates": {
+      "means": 0.00005,
+      "log_scales": 0.0002,
+      "quats_wxyz": 0.0001,
+      "opacity_logits": 0.0005,
+      "sh0": 0.001,
+      "shN": 0.00005
+    }
+  }
+}

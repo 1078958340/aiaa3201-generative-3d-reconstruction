@@ -1,0 +1,127 @@
+{
+  "status": "passed",
+  "environment_id": "env-20261205-01",
+  "pilot_id": "dl3dv2-pilot-20261205-01",
+  "formal_and_supplementary": {
+    "successful_stages": 40,
+    "distinct_checkpoints": 18,
+    "per_view_metric_rows": 591
+  },
+  "part2_sparse_exact_baseline_renders": 87,
+  "waymo_black_views_in_each_round": [
+    15,
+    15,
+    15
+  ],
+  "confidence_reused_supervision_matches": 4,
+  "formal": {
+    "DL3DV-2": {
+      "run_id": "dl3dv2-formal-20261205-01",
+      "rounds": [
+        0,
+        1,
+        2
+      ],
+      "test_views_per_round": 39,
+      "checkpoint_sha256": [
+        "0a45c450ecce33c2d594b7c8c1e2240ebf29f0844cfa7ccede1b46369f9cea3d",
+        "7870d74cb7d20c57db7893426370d93d00367396bca7a829357165647fed1fbb",
+        "f31b349463c7ae2039dc9f277eaca56809cef25fe677e535deca2a1fa7f4599e"
+      ],
+      "successful_stages": 7,
+      "scored_views": 117
+    },
+    "Re10k-1": {
+      "run_id": "re10k1-formal-20261205-01",
+      "rounds": [
+        0,
+        1,
+        2
+      ],
+      "test_views_per_round": 23,
+      "checkpoint_sha256": [
+        "4b9a197472be7a2ccaa27e329404f9d29c62d0f17666ca8808fe6d1d85344444",
+        "2ca5d08c6b3033cb1fc7fcd00a9e4052dcd0f77346b0e0c8b6a6bb548ae5eeb1",
+        "96a3cc97659aa85464cbf4712c39d635592930e3200c67df4158325b511c7544"
+      ],
+      "successful_stages": 7,
+      "scored_views": 69
+    },
+    "Waymo-405841": {
+      "run_id": "waymo405841-formal-20261205-01",
+      "rounds": [
+        0,
+        1,
+        2
+      ],
+      "test_views_per_round": 25,
+      "checkpoint_sha256": [
+        "660718ed6610356b302ddc1eb84f95a9ea51e1b307a442396a0d641a261e11c4",
+        "556b6de90b6af821578685342809ae7e69b0412428ca4fa8a7dfdffd2e03b7d0",
+        "8ca320500e7fc401054222f87721b7acbfb885dcf205e0a9a2bc86942ca4ef2d"
+      ],
+      "successful_stages": 7,
+      "scored_views": 75
+    }
+  },
+  "supplementary": {
+    "Truck": {
+      "run_id": "truck-formal-20261205-02",
+      "rounds": [
+        0,
+        1,
+        2
+      ],
+      "test_views_per_round": 32,
+      "checkpoint_sha256": [
+        "adf79340167f8a2cc1c53086e5bf4689b5228d741310c82b7f71817df6fffd17",
+        "6e99166b713974f6c0264a2debd953e0f63b52b54e7fc6f53905a61d8434119a",
+        "712258d42a00813afe93c2c69f0ba823a73101b3c885964e774593bec80aa9ab"
+      ],
+      "successful_stages": 7,
+      "scored_views": 96
+    },
+    "DL3DV-2 extension": {
+      "run_id": "dl3dv2-fourround-20261205-01",
+      "rounds": [
+        3,
+        4
+      ],
+      "test_views_per_round": 39,
+      "checkpoint_sha256": [
+        "f646909bbd5a0e129a5ab513faff74090099d95dd598588ee3ede61ee46c7991",
+        "4e3a9ab7f5fa1ecee714d5afc22f60cb7c5974e7bded551ec36dd9c729b42fb0"
+      ],
+      "successful_stages": 4,
+      "scored_views": 78
+    },
+    "DL3DV-2 real only": {
+      "run_id": "dl3dv2-real-20261205-01",
+      "rounds": [
+        1,
+        2
+      ],
+      "test_views_per_round": 39,
+      "checkpoint_sha256": [
+        "19dffd8d138d2df55ca0ef2fe7857ea5240eba94e59c5ec37a604c9244c62efa",
+        "4554b6ebf5d626354bdf79dc8bf29ab37ba8bb3df15c7623105801dac5dce08c"
+      ],
+      "successful_stages": 4,
+      "scored_views": 78
+    },
+    "DL3DV-2 confidence": {
+      "run_id": "dl3dv2-confidence-20261205-01",
+      "rounds": [
+        1,
+        2
+      ],
+      "test_views_per_round": 39,
+      "checkpoint_sha256": [
+        "7e89828c12af3ef3b38baaa0d8630f4fbe9cfd4b8fc36db6ec60707b32f471fd",
+        "7766fc20048582a27de7e85d6e7a3876abf56d24a017aa9ad14e35a920f43c3c"
+      ],
+      "successful_stages": 4,
+      "scored_views": 78
+    }
+  }
+}

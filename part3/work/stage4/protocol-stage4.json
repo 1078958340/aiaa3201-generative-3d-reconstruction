@@ -1,0 +1,58 @@
+{
+  "version": "part3-stage4-v1",
+  "formal_protocol_sha256": "7ae5eb1e510048207018a686bd6a976daefce879c73de3bc6390c0c44f67c97b",
+  "truck": {
+    "run_id": "truck-formal-20261205-02",
+    "image_count": 251,
+    "test_stride": 8,
+    "test_offset": 0,
+    "size": [
+      768,
+      432
+    ],
+    "anchor_candidates": [
+      60
+    ],
+    "min_adjacent_sift_inliers": 8,
+    "min_adjacent_supported_fraction": 0.8,
+    "colmap_version": "3.13.0",
+    "colmap_wheel_linux_cp310_sha256": "40c03735760a97f6e242cb7c6c748aed9314d0425afb8e590f684dbc47581888",
+    "colmap_seed": 0,
+    "colmap_threads": 4,
+    "min_colmap_points": 500,
+    "normalized_camera_median_radius": 4,
+    "initial_min_scale": 0.003,
+    "initial_max_scale": 0.15,
+    "initial_opacity": 0.1,
+    "warmup_steps": 2400,
+    "warmup_lr": {
+      "means": 0.0005,
+      "log_scales": 0.005,
+      "quats_wxyz": 0.001,
+      "opacity_logits": 0.02,
+      "sh0": 0.003,
+      "shN": 0.0002
+    },
+    "min_colmap_registration_fraction": 0.85,
+    "max_unregistered_gap_source_frames": 14
+  },
+  "dl3dv2": {
+    "formal_run": "dl3dv2-formal-20261205-01",
+    "extension_run": "dl3dv2-fourround-20261205-01",
+    "real_run": "dl3dv2-real-20261205-01",
+    "confidence_run": "dl3dv2-confidence-20261205-01",
+    "training_config_sha256": "85f7ac4ac1cde0c9d67a91ab16883a300d56fb8009f7bdf2cb235be7b57bf109",
+    "evaluation_config_sha256": "66df1b0ecc5fcf9c62451b74276574eef2755b5246eb8111a16393d16072d5e6",
+    "r0_cameras_sha256": "a3172e4c05f90300ef4d8c10b01a91f259feacff683a2eeff0213b0980ed893c",
+    "checkpoints_sha256": {
+      "round0": "0a45c450ecce33c2d594b7c8c1e2240ebf29f0844cfa7ccede1b46369f9cea3d",
+      "round1": "7870d74cb7d20c57db7893426370d93d00367396bca7a829357165647fed1fbb",
+      "round2": "f31b349463c7ae2039dc9f277eaca56809cef25fe677e535deca2a1fa7f4599e"
+    }
+  },
+  "confidence": {
+    "delta_scale_rgb_01": 0.08,
+    "weight_floor": 0.02,
+    "method": "Full-frame RGB MAE on two 8-bit repairs of the same cached formal target rendered from the same checkpoint. Use the formal earlier-anchor repair bytes for supervision. For d = MAE/255, use max(weight_floor, formal_pseudo_weight * exp(-d / delta_scale_rgb_01))."
+  }
+}
