@@ -13,3 +13,8 @@ python work/env-check/difix_snapshot.py check cache/difix_ref
 ```
 
 The script uses Python 3 and curl. If the GPU server has limited network access, download and check the snapshot on a local machine, then copy the verified snapshot directory to the server. The three model weight digests are also listed in [difix_weights.sha256](work/env-check/difix_weights.sha256).
+
+## GPU environment and validation
+
+- [Set up the environment and run the CUDA checks](work/env-check/README.md)
+- [RTX A6000 validation results](results/env-20261205-01/summary.md)

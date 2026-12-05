@@ -1,1 +1,7 @@
+/bin/
 /cache/
+/env/
+/runs/
+/src/
+/tmp/
+/weights/
